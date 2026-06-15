@@ -1,7 +1,8 @@
 export default function Home() {
     return (
-        <div>
-            <h1>My Next.js App is Live 🚀</h1>
+        <div style={{ padding: "40px" }}>
+            <h1>🚀 My App is Live</h1>
+            <p>Next.js deployment working</p>
         </div>
     );
 }
